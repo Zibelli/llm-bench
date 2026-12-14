@@ -1,0 +1,19 @@
+{
+  "id": "support_en_01",
+  "language": "en",
+  "schema": "SupportTicket",
+  "input": "From: d.okafor@example.com\nSubject: Package never arrived\n\nHi team,\nMy order #48815 (Trailhead 40L backpack) was marked as delivered on Monday, but nothing showed up at my door. Please refund the full $129.00. You can call me on 555-0177.\nThanks, Daniel Okafor",
+  "expected": {
+    "customer": {
+      "name": "Daniel Okafor",
+      "email": "d.okafor@example.com",
+      "phone": "555-0177"
+    },
+    "category": "shipping",
+    "product": "Trailhead 40L backpack",
+    "order_id": "48815",
+    "is_urgent": false,
+    "error_codes": [],
+    "refund_amount": 129.0
+  }
+}

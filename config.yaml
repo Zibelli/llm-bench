@@ -1,0 +1,37 @@
+# Prices are USD per 1M tokens. Fill them in from
+# https://platform.claude.com/docs/en/about-claude/pricing
+# While a price is null, cost is reported as n/a. Ollama models always cost 0.
+timeout_seconds: 300
+max_tokens: 8192
+
+models:
+  - name: qwen3:8b
+    provider: ollama
+
+  - name: qwen2.5:latest
+    provider: ollama
+
+  # effort: low | medium | high | xhigh | max. Thinking tokens count as output.
+  - name: claude-haiku-5-5
+    provider: anthropic
+    effort: low
+    input_price: null
+    output_price: null
+
+  - name: claude-sonnet-5-5
+    provider: anthropic
+    effort: low
+    input_price: null
+    output_price: null
+
+  # - name: claude-opus-5-5
+  #   provider: anthropic
+  #   effort: low
+  #   input_price: null
+  #   output_price: null
+
+  # - name: claude-fable-5-2
+  #   provider: anthropic
+  #   effort: low
+  #   input_price: null
+  #   output_price: null

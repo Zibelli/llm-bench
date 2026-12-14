@@ -1,0 +1,28 @@
+{
+  "id": "contract_pt_02",
+  "language": "pt",
+  "schema": "Contract",
+  "input": "CONTRATO DE PRESTAÇÃO DE SERVIÇOS\nCONTRATANTE: Padaria Trigo Dourado Ltda\nCONTRATADA: Faro Marketing Digital ME\nA CONTRATADA fará a gestão das redes sociais da CONTRATANTE a partir de 15/01/2026, pelo prazo de um ano, por R$ 1.800,00 mensais, pagos até o dia 10 de cada mês. A rescisão exige comunicação por escrito com 60 dias de antecedência. Foro: Belo Horizonte.",
+  "expected": {
+    "contract_type": "service",
+    "parties": [
+      {
+        "name": "Padaria Trigo Dourado Ltda",
+        "role": "client"
+      },
+      {
+        "name": "Faro Marketing Digital ME",
+        "role": "provider"
+      }
+    ],
+    "start_date": "2026-01-15",
+    "duration_months": 12,
+    "monthly_payment": {
+      "amount": 1800.0,
+      "currency": "BRL",
+      "due_day": 10
+    },
+    "notice_days": 60,
+    "jurisdiction": "Belo Horizonte"
+  }
+}

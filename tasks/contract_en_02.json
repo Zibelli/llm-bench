@@ -1,0 +1,28 @@
+{
+  "id": "contract_en_02",
+  "language": "en",
+  "schema": "Contract",
+  "input": "EMPLOYMENT AGREEMENT\nEmployer: Larkspur Analytics LLC. Employee: Naomi Feldman.\nEmployment begins on June 15, 2026 and continues for an indefinite term. The Employee will receive a salary of $7,250.00 per month, paid on the last business day of each month. Either party may end this Agreement with two weeks' written notice. The courts of Oregon have jurisdiction.",
+  "expected": {
+    "contract_type": "employment",
+    "parties": [
+      {
+        "name": "Larkspur Analytics LLC",
+        "role": "employer"
+      },
+      {
+        "name": "Naomi Feldman",
+        "role": "employee"
+      }
+    ],
+    "start_date": "2026-06-15",
+    "duration_months": null,
+    "monthly_payment": {
+      "amount": 7250.0,
+      "currency": "USD",
+      "due_day": null
+    },
+    "notice_days": 14,
+    "jurisdiction": "Oregon"
+  }
+}

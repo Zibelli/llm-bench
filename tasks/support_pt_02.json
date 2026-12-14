@@ -1,0 +1,22 @@
+{
+  "id": "support_pt_02",
+  "language": "pt",
+  "schema": "SupportTicket",
+  "input": "De: renata.campos@example.com\nAssunto: URGENTE - aplicativo não abre\n\nBom dia. O aplicativo GestorFácil parou de abrir hoje cedo. Primeiro apareceu o erro GF-503 e, depois de reinstalar, o erro GF-118. Preciso fechar a folha de pagamento até as 17h de hoje, então é urgente!\n\nRenata Campos",
+  "expected": {
+    "customer": {
+      "name": "Renata Campos",
+      "email": "renata.campos@example.com",
+      "phone": null
+    },
+    "category": "technical",
+    "product": "GestorFácil",
+    "order_id": null,
+    "is_urgent": true,
+    "error_codes": [
+      "GF-503",
+      "GF-118"
+    ],
+    "refund_amount": null
+  }
+}

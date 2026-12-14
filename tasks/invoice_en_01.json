@@ -1,0 +1,36 @@
+{
+  "id": "invoice_en_01",
+  "language": "en",
+  "schema": "Invoice",
+  "input": "INVOICE No. INV-20871\nDate: March 18, 2026          Due: April 1, 2026\nFrom: Northwind Office Supply Inc. (EIN 12-3456789)\nBill to: Harbor Lane Dental LLC (EIN 98-7654321)\n\n12 x Ink cartridge @ $24.99\n2 x Desk lamp @ $149.50\n\nSubtotal $598.88\nSales tax (8%) $47.91\nAmount due $646.79 USD\nCharged to Visa ending 4242.",
+  "expected": {
+    "number": "INV-20871",
+    "issue_date": "2026-03-18",
+    "due_date": "2026-04-01",
+    "seller": {
+      "name": "Northwind Office Supply Inc.",
+      "tax_id": "12-3456789"
+    },
+    "buyer": {
+      "name": "Harbor Lane Dental LLC",
+      "tax_id": "98-7654321"
+    },
+    "items": [
+      {
+        "description": "Ink cartridge",
+        "quantity": 12,
+        "unit_price": 24.99
+      },
+      {
+        "description": "Desk lamp",
+        "quantity": 2,
+        "unit_price": 149.5
+      }
+    ],
+    "discount": null,
+    "tax": 47.91,
+    "total": 646.79,
+    "currency": "USD",
+    "payment_method": "credit_card"
+  }
+}

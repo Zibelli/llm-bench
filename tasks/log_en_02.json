@@ -1,0 +1,38 @@
+{
+  "id": "log_en_02",
+  "language": "en",
+  "schema": "LogIncident",
+  "input": "Host: cache-eu-2\nDate: 19 April 2026\n03:15:40 INFO scheduler nightly job started\n03:16:02 ERROR redis out of memory [OOM-137]\n03:16:03 ERROR scheduler job aborted [JOB-9]\n03:16:08 FATAL redis process exited [OOM-137]",
+  "expected": {
+    "log_date": "2026-04-19",
+    "host": "cache-eu-2",
+    "events": [
+      {
+        "time": "03:15:40",
+        "severity": "info",
+        "component": "scheduler"
+      },
+      {
+        "time": "03:16:02",
+        "severity": "error",
+        "component": "redis"
+      },
+      {
+        "time": "03:16:03",
+        "severity": "error",
+        "component": "scheduler"
+      },
+      {
+        "time": "03:16:08",
+        "severity": "critical",
+        "component": "redis"
+      }
+    ],
+    "error_codes": [
+      "OOM-137",
+      "JOB-9"
+    ],
+    "affected_user": null,
+    "resolved": false
+  }
+}

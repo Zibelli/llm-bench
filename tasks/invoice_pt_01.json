@@ -1,0 +1,36 @@
+{
+  "id": "invoice_pt_01",
+  "language": "pt",
+  "schema": "Invoice",
+  "input": "NOTA FISCAL Nº 004.512\nEmissão: 12/03/2026    Vencimento: 11/04/2026\nEmitente: Móveis Aurora Ltda - CNPJ 12.345.678/0001-90\nDestinatário: Clínica Boa Vista S/A - CNPJ 98.765.432/0001-10\n\nQtd  Descrição               Unitário\n3    Cadeira ergonômica      R$ 450,00\n1    Mesa de reunião         R$ 1.280,50\n\nSubtotal: R$ 2.630,50\nDesconto: R$ 130,50\nTOTAL: R$ 2.500,00\nPagamento via boleto bancário.",
+  "expected": {
+    "number": "004.512",
+    "issue_date": "2026-03-12",
+    "due_date": "2026-04-11",
+    "seller": {
+      "name": "Móveis Aurora Ltda",
+      "tax_id": "12.345.678/0001-90"
+    },
+    "buyer": {
+      "name": "Clínica Boa Vista S/A",
+      "tax_id": "98.765.432/0001-10"
+    },
+    "items": [
+      {
+        "description": "Cadeira ergonômica",
+        "quantity": 3,
+        "unit_price": 450.0
+      },
+      {
+        "description": "Mesa de reunião",
+        "quantity": 1,
+        "unit_price": 1280.5
+      }
+    ],
+    "discount": 130.5,
+    "tax": null,
+    "total": 2500.0,
+    "currency": "BRL",
+    "payment_method": "boleto"
+  }
+}

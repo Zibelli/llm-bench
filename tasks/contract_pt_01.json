@@ -1,0 +1,28 @@
+{
+  "id": "contract_pt_01",
+  "language": "pt",
+  "schema": "Contract",
+  "input": "CONTRATO DE LOCAÇÃO RESIDENCIAL\nLOCADOR: Sérgio Antunes Braga. LOCATÁRIA: Camila Duarte Rocha.\nO prazo da locação é de 30 (trinta) meses, com início em 1º de abril de 2026. O aluguel mensal é de R$ 2.350,00, com vencimento todo dia 5. Qualquer das partes poderá rescindir o contrato mediante aviso prévio de 30 dias. Fica eleito o foro da comarca de Campinas.",
+  "expected": {
+    "contract_type": "lease",
+    "parties": [
+      {
+        "name": "Sérgio Antunes Braga",
+        "role": "landlord"
+      },
+      {
+        "name": "Camila Duarte Rocha",
+        "role": "tenant"
+      }
+    ],
+    "start_date": "2026-04-01",
+    "duration_months": 30,
+    "monthly_payment": {
+      "amount": 2350.0,
+      "currency": "BRL",
+      "due_day": 5
+    },
+    "notice_days": 30,
+    "jurisdiction": "Campinas"
+  }
+}

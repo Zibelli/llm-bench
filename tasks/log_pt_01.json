@@ -1,0 +1,38 @@
+{
+  "id": "log_pt_01",
+  "language": "pt",
+  "schema": "LogIncident",
+  "input": "2026-02-11 08:14:02 srv-pagamentos-01 [INFO] gateway: requisição recebida do usuário u-3391\n2026-02-11 08:14:05 srv-pagamentos-01 [WARN] banco: conexão lenta (2300 ms)\n2026-02-11 08:14:09 srv-pagamentos-01 [ERROR] banco: tempo esgotado, código DB-1205\n2026-02-11 08:14:10 srv-pagamentos-01 [ERROR] gateway: pagamento recusado, código PG-500",
+  "expected": {
+    "log_date": "2026-02-11",
+    "host": "srv-pagamentos-01",
+    "events": [
+      {
+        "time": "08:14:02",
+        "severity": "info",
+        "component": "gateway"
+      },
+      {
+        "time": "08:14:05",
+        "severity": "warning",
+        "component": "banco"
+      },
+      {
+        "time": "08:14:09",
+        "severity": "error",
+        "component": "banco"
+      },
+      {
+        "time": "08:14:10",
+        "severity": "error",
+        "component": "gateway"
+      }
+    ],
+    "error_codes": [
+      "DB-1205",
+      "PG-500"
+    ],
+    "affected_user": "u-3391",
+    "resolved": false
+  }
+}

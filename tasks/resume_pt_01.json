@@ -1,0 +1,41 @@
+{
+  "id": "resume_pt_01",
+  "language": "pt",
+  "schema": "Resume",
+  "input": "BEATRIZ NOGUEIRA LIMA\nRecife - PE | beatriz.lima@example.com\n\nEXPERIÊNCIA\nEngenheira de Dados, Maré Tecnologia (2022 - atual)\nAnalista de BI, Grupo Sertão (2018 - 2022)\n\nHABILIDADES\nPython, SQL, Airflow, Power BI\n\nIDIOMAS\nPortuguês (nativo), Inglês (avançado)",
+  "expected": {
+    "full_name": "Beatriz Nogueira Lima",
+    "email": "beatriz.lima@example.com",
+    "city": "Recife",
+    "positions": [
+      {
+        "company": "Maré Tecnologia",
+        "title": "Engenheira de Dados",
+        "start_year": 2022,
+        "end_year": null
+      },
+      {
+        "company": "Grupo Sertão",
+        "title": "Analista de BI",
+        "start_year": 2018,
+        "end_year": 2022
+      }
+    ],
+    "skills": [
+      "Python",
+      "SQL",
+      "Airflow",
+      "Power BI"
+    ],
+    "languages": [
+      {
+        "name": "Portuguese",
+        "level": "native"
+      },
+      {
+        "name": "English",
+        "level": "advanced"
+      }
+    ]
+  }
+}

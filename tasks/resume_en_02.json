@@ -1,0 +1,50 @@
+{
+  "id": "resume_en_02",
+  "language": "en",
+  "schema": "Resume",
+  "input": "TOMASZ ZIELINSKI - Product Designer\nContact: tomasz.z@example.com\n\n2015-2017  Junior Designer at Papercrane Agency\n2017-2021  Product Designer at Fernway Bank\n2021-2024  Lead Product Designer at Kitebird\n\nSkills: Figma, Prototyping, User research\nLanguages: Polish (native), English (fluent), German (intermediate)\nCurrently on a career break.",
+  "expected": {
+    "full_name": "Tomasz Zielinski",
+    "email": "tomasz.z@example.com",
+    "city": null,
+    "positions": [
+      {
+        "company": "Papercrane Agency",
+        "title": "Junior Designer",
+        "start_year": 2015,
+        "end_year": 2017
+      },
+      {
+        "company": "Fernway Bank",
+        "title": "Product Designer",
+        "start_year": 2017,
+        "end_year": 2021
+      },
+      {
+        "company": "Kitebird",
+        "title": "Lead Product Designer",
+        "start_year": 2021,
+        "end_year": 2024
+      }
+    ],
+    "skills": [
+      "Figma",
+      "Prototyping",
+      "User research"
+    ],
+    "languages": [
+      {
+        "name": "Polish",
+        "level": "native"
+      },
+      {
+        "name": "English",
+        "level": "fluent"
+      },
+      {
+        "name": "German",
+        "level": "intermediate"
+      }
+    ]
+  }
+}

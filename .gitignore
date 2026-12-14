@@ -225,3 +225,4 @@ __marimo__/
 # Benchmark output
 results/*
 !results/.gitkeep
+matriz.md

@@ -1,0 +1,19 @@
+{
+  "id": "support_pt_01",
+  "language": "pt",
+  "schema": "SupportTicket",
+  "input": "De: marcos.vilela@example.com\nAssunto: Cobrança em duplicidade\n\nOlá, fui cobrado duas vezes pela assinatura do Plano Família neste mês. O pedido é o #BR-77120. Peço o estorno de R$ 59,90 referente à segunda cobrança. Não tenho pressa, mas gostaria de uma confirmação.\n\nObrigado,\nMarcos Vilela\n(11) 5555-0142",
+  "expected": {
+    "customer": {
+      "name": "Marcos Vilela",
+      "email": "marcos.vilela@example.com",
+      "phone": "(11) 5555-0142"
+    },
+    "category": "billing",
+    "product": "Plano Família",
+    "order_id": "BR-77120",
+    "is_urgent": false,
+    "error_codes": [],
+    "refund_amount": 59.9
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "invoice_pt_02",
+  "language": "pt",
+  "schema": "Invoice",
+  "input": "Nota de serviço 2026/118, emitida em 2 de fevereiro de 2026 por Ipê Consultoria ME (CNPJ 11.222.333/0001-44) para Joana Prado Teles, CPF 123.456.789-09.\nServiço prestado: Consultoria em dados, 40 horas a R$ 180,00 a hora.\nISS (5%): R$ 360,00. Valor total a pagar: R$ 7.560,00. Pago à vista por Pix.",
+  "expected": {
+    "number": "2026/118",
+    "issue_date": "2026-02-02",
+    "due_date": null,
+    "seller": {
+      "name": "Ipê Consultoria ME",
+      "tax_id": "11.222.333/0001-44"
+    },
+    "buyer": {
+      "name": "Joana Prado Teles",
+      "tax_id": "123.456.789-09"
+    },
+    "items": [
+      {
+        "description": "Consultoria em dados",
+        "quantity": 40,
+        "unit_price": 180.0
+      }
+    ],
+    "discount": null,
+    "tax": 360.0,
+    "total": 7560.0,
+    "currency": "BRL",
+    "payment_method": "pix"
+  }
+}

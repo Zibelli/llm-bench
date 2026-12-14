@@ -1,0 +1,50 @@
+{
+  "id": "resume_pt_02",
+  "language": "pt",
+  "schema": "Resume",
+  "input": "Meu nome é Otávio Reis Fontana e moro em Curitiba. Trabalhei como Estagiário de Suporte na Pinhal Sistemas em 2019, saindo no mesmo ano. De 2020 a 2023 fui Desenvolvedor Júnior na Araucária Software, e desde 2023 sou Desenvolvedor Pleno na Lumen Digital.\nHabilidades técnicas: Java, Spring Boot, PostgreSQL.\nIdiomas: português nativo, espanhol intermediário e inglês básico.",
+  "expected": {
+    "full_name": "Otávio Reis Fontana",
+    "email": null,
+    "city": "Curitiba",
+    "positions": [
+      {
+        "company": "Pinhal Sistemas",
+        "title": "Estagiário de Suporte",
+        "start_year": 2019,
+        "end_year": 2019
+      },
+      {
+        "company": "Araucária Software",
+        "title": "Desenvolvedor Júnior",
+        "start_year": 2020,
+        "end_year": 2023
+      },
+      {
+        "company": "Lumen Digital",
+        "title": "Desenvolvedor Pleno",
+        "start_year": 2023,
+        "end_year": null
+      }
+    ],
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL"
+    ],
+    "languages": [
+      {
+        "name": "Portuguese",
+        "level": "native"
+      },
+      {
+        "name": "Spanish",
+        "level": "intermediate"
+      },
+      {
+        "name": "English",
+        "level": "basic"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "log_pt_02",
+  "language": "pt",
+  "schema": "LogIncident",
+  "input": "Registro do servidor estoque-03, dia 27/01/2026\n22:40:11 | FATAL | sincronizador | falha ao gravar em disco (E-DISK-28)\n22:41:30 | WARN | monitor | reinício automático iniciado\n22:42:05 | ERROR | sincronizador | nova falha ao gravar em disco (E-DISK-28)\n22:47:52 | INFO | sincronizador | serviço restabelecido, fila processada",
+  "expected": {
+    "log_date": "2026-01-27",
+    "host": "estoque-03",
+    "events": [
+      {
+        "time": "22:40:11",
+        "severity": "critical",
+        "component": "sincronizador"
+      },
+      {
+        "time": "22:41:30",
+        "severity": "warning",
+        "component": "monitor"
+      },
+      {
+        "time": "22:42:05",
+        "severity": "error",
+        "component": "sincronizador"
+      },
+      {
+        "time": "22:47:52",
+        "severity": "info",
+        "component": "sincronizador"
+      }
+    ],
+    "error_codes": [
+      "E-DISK-28"
+    ],
+    "affected_user": null,
+    "resolved": true
+  }
+}

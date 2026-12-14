@@ -1,0 +1,21 @@
+{
+  "id": "support_en_02",
+  "language": "en",
+  "schema": "SupportTicket",
+  "input": "From: priya.raman@example.com\nSubject: Locked out of my account\n\nHello, I changed my phone and now I can't sign in to CloudDesk Pro. The login page says AUTH-401 each time. I have a client demo tomorrow at 9am and need access restored before then.\nBest, Priya Raman",
+  "expected": {
+    "customer": {
+      "name": "Priya Raman",
+      "email": "priya.raman@example.com",
+      "phone": null
+    },
+    "category": "account",
+    "product": "CloudDesk Pro",
+    "order_id": null,
+    "is_urgent": true,
+    "error_codes": [
+      "AUTH-401"
+    ],
+    "refund_amount": null
+  }
+}

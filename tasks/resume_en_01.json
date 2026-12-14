@@ -1,0 +1,42 @@
+{
+  "id": "resume_en_01",
+  "language": "en",
+  "schema": "Resume",
+  "input": "Grace Whitfield\nDenver, Colorado | grace.whitfield@example.com\n\nExperience\n- Site Reliability Engineer, Summit Cloud, Jan 2021 to present\n- Systems Administrator, Pine Valley Hospital, Jun 2016 to Dec 2020\n\nSkills: Kubernetes, Terraform, Go, Prometheus, Linux\nLanguages: English (native), French (basic)",
+  "expected": {
+    "full_name": "Grace Whitfield",
+    "email": "grace.whitfield@example.com",
+    "city": "Denver",
+    "positions": [
+      {
+        "company": "Summit Cloud",
+        "title": "Site Reliability Engineer",
+        "start_year": 2021,
+        "end_year": null
+      },
+      {
+        "company": "Pine Valley Hospital",
+        "title": "Systems Administrator",
+        "start_year": 2016,
+        "end_year": 2020
+      }
+    ],
+    "skills": [
+      "Kubernetes",
+      "Terraform",
+      "Go",
+      "Prometheus",
+      "Linux"
+    ],
+    "languages": [
+      {
+        "name": "English",
+        "level": "native"
+      },
+      {
+        "name": "French",
+        "level": "basic"
+      }
+    ]
+  }
+}

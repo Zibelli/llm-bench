@@ -1,0 +1,36 @@
+{
+  "id": "invoice_en_02",
+  "language": "en",
+  "schema": "Invoice",
+  "input": "Invoice number: BW-0093\nIssued 5 March 2026, payable within 30 days of issue by bank transfer.\nBrightwater Studio Ltd, VAT GB123456789\nClient: Amelia Hartley\n\nBrand design package, 1 unit, £1,200.00\nRevision round, 3 units, £85.00 each\n\nNet £1,455.00. Loyalty discount 10%: -£145.50. VAT 20%: £261.90.\nTotal payable: £1,571.40",
+  "expected": {
+    "number": "BW-0093",
+    "issue_date": "2026-03-05",
+    "due_date": "2026-04-04",
+    "seller": {
+      "name": "Brightwater Studio Ltd",
+      "tax_id": "GB123456789"
+    },
+    "buyer": {
+      "name": "Amelia Hartley",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "description": "Brand design package",
+        "quantity": 1,
+        "unit_price": 1200.0
+      },
+      {
+        "description": "Revision round",
+        "quantity": 3,
+        "unit_price": 85.0
+      }
+    ],
+    "discount": 145.5,
+    "tax": 261.9,
+    "total": 1571.4,
+    "currency": "GBP",
+    "payment_method": "bank_transfer"
+  }
+}

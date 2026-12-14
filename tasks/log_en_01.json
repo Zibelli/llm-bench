@@ -1,0 +1,37 @@
+{
+  "id": "log_en_01",
+  "language": "en",
+  "schema": "LogIncident",
+  "input": "2026-03-09T14:02:17Z web-07 auth WARN repeated failed login for user=jmercer\n2026-03-09T14:02:44Z web-07 auth ERROR account locked code=AUTH-423 user=jmercer\n2026-03-09T14:10:03Z web-07 admin INFO account unlocked by operator user=jmercer\n2026-03-09T14:10:21Z web-07 auth INFO login succeeded, access restored user=jmercer",
+  "expected": {
+    "log_date": "2026-03-09",
+    "host": "web-07",
+    "events": [
+      {
+        "time": "14:02:17",
+        "severity": "warning",
+        "component": "auth"
+      },
+      {
+        "time": "14:02:44",
+        "severity": "error",
+        "component": "auth"
+      },
+      {
+        "time": "14:10:03",
+        "severity": "info",
+        "component": "admin"
+      },
+      {
+        "time": "14:10:21",
+        "severity": "info",
+        "component": "auth"
+      }
+    ],
+    "error_codes": [
+      "AUTH-423"
+    ],
+    "affected_user": "jmercer",
+    "resolved": true
+  }
+}

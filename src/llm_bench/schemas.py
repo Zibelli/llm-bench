@@ -33,7 +33,7 @@ class PaymentMethod(StrEnum):
 
 class Party(Schema):
     name: str
-    tax_id: str | None = Field(description="Tax ID (CNPJ, CPF, EIN, VAT) as written")
+    tax_id: str | None = Field(description="Tax ID (CNPJ, CPF, EIN, VAT) as written, without the label")
 
 
 class LineItem(Schema):

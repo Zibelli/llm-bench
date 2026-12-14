@@ -2,7 +2,7 @@
   "id": "contract_en_01",
   "language": "en",
   "schema": "Contract",
-  "input": "MUTUAL TERMS OF CONFIDENTIALITY (NON-DISCLOSURE AGREEMENT)\nThis Agreement takes effect on May 4, 2026 between Quillmark Robotics Inc. (the \"Disclosing Party\") and Evan Castellano (the \"Receiving Party\"). The Receiving Party shall keep all Confidential Information secret for two (2) years from the effective date. No fees are payable under this Agreement. It is governed by the laws of Delaware.",
+  "input": "MUTUAL TERMS OF CONFIDENTIALITY (NON-DISCLOSURE AGREEMENT)\nThis Agreement takes effect on May 4, 2026 between Quillmark Robotics Inc. (the \"Disclosing Party\") and Evan Castellano (the \"Receiving Party\"). The Receiving Party shall keep all Confidential Information secret. The term of this Agreement is two (2) years from the effective date. No fees are payable under this Agreement. It is governed by the laws of Delaware.",
   "expected": {
     "contract_type": "nda",
     "parties": [

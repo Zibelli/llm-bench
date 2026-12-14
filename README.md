@@ -74,3 +74,19 @@ Failed calls (network or API errors) are counted under Errors and left out of ev
 
 ## Results
 
+Run `20261213-232037`: 20 tasks, one call per task and model.
+
+| Model | Errors | Mean latency (s) | p95 latency (s) | Cold start (s) | Valid % | Accuracy % | Tokens in | Tokens out |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|
+| qwen3:8b | 0 | 4.22 | 5.93 | 6.14 | 100.0 | 96.1 | 14575 | 3613 |
+| qwen2.5:latest | 0 | 3.87 | 5.41 | 5.46 | 100.0 | 98.3 | 14415 | 3642 |
+
+**Hardware:** NVIDIA GTX 1080 Ti (11 GB), both models quantized to Q4_K_M. The Claude models were not part of this run.
+
+This run predates the locale rules added to the system prompt in `b8d337f`, so it shows the models under the earlier prompt.
+
+### Findings
+
+1. **A Brazilian thousands separator turned a rent of R$ 2.350,00 into 2.35.** In `contract_pt_01`, `qwen3:8b` read the thousands dot as a decimal point, making the value 1,000 times too small. It did so in all three saved runs that include the task, yet it converted `R$ 1.800,00` and `R$ 7.560,00` correctly. `qwen2.5` got all of them right. The earlier prompt asked for a dot as the decimal separator but never mentioned thousands separators, which is a likely cause.
+2. **Valid output is not correct output.** All 40 answers passed the schema, but 11 had at least one wrong field. The 2.35 above is a valid number, so schema validation alone would have let it through.
+3. **Both models did worse in Portuguese.** Accuracy fell from 99.4% in English to 92.8% in Portuguese for `qwen3:8b`, and from 98.9% to 97.7% for `qwen2.5`. One error shared by both: they left language names in Portuguese ("Inglês") although the schema asks for English. With ten tasks per language, treat the size of the gap as indicative.

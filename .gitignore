@@ -226,3 +226,6 @@ __marimo__/
 results/*
 !results/.gitkeep
 matriz.md
+
+# Scratch / practice
+practice/
